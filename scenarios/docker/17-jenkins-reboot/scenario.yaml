@@ -1,0 +1,6 @@
+title: 재부팅 후 Jenkins 가 안 떠요
+category: jenkins
+level: 3
+minutes: 25
+tags: [reboot, restart policy, docker update, EBS, mount, /etc/fstab, UUID, nofail]
+summary: 커널 보안 패치 뒤 서버를 재부팅했더니 Jenkins 가 죽어 있다. 재시작 정책이 없던 컨테이너와 fstab 에 없어서 안 붙은 EBS 데이터 디스크를 찾아 고치고, 다음 재부팅에도 자동으로 살아나게 만든다.

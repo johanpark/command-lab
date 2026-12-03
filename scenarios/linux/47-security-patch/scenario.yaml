@@ -1,0 +1,6 @@
+title: 보안 패치하되 Docker 는 건드리지 않기
+category: ec2
+level: 3
+minutes: 25
+tags: [apt update, apt list --upgradable, apt-mark hold, full-upgrade, kept back, reboot-required, 커널]
+summary: 보안 업데이트와 커널을 올리면서, 업그레이드하면 Jenkins 컨테이너가 다 내려가는 docker-ce 와 containerd.io 는 고정(hold)한다. 커널이 kept back 되는 이유와 재부팅이 필요한지 확인하는 법을 익힌다.

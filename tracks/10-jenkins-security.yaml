@@ -1,0 +1,10 @@
+title: Jenkins 서버 보안 패치
+icon: 🔧
+description: Docker 로 띄운 Jenkins 를 운영하며 자주 하는 일. OS 보안 패치와 커널 재부팅, Jenkins 본체·플러그인 업그레이드를 데이터 잃지 않고 하기.
+steps:
+  - docker/08-inspect-container
+  - docker/04-volume-data
+  - linux/47-security-patch
+  - docker/17-jenkins-reboot
+  - docker/15-jenkins-upgrade
+  - docker/16-jenkins-plugins

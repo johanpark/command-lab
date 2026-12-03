@@ -1,0 +1,6 @@
+title: Jenkins LTS 보안 업그레이드
+category: jenkins
+level: 2
+minutes: 25
+tags: [jenkins, docker inspect, 백업, LTS, 버전 고정, 볼륨]
+summary: 보안 권고가 나온 Jenkins 컨테이너를 고쳐진 LTS 버전으로 올린다. jenkins_home 을 먼저 백업하고, 기존 실행 옵션(볼륨·포트·재시작 정책·JAVA_OPTS)을 그대로 살려서 새 이미지로 교체한다.

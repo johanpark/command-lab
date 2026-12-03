@@ -82,7 +82,7 @@ lab web --open            # http://localhost:4000
 
 왼쪽에서 시나리오를 고르고 **▶ 시작**을 누르면 오른쪽에 터미널이 열립니다. 문제, 힌트, 채점 결과, 해설, 내가 입력한 명령어가 한 화면에 보입니다. CLI와 웹은 같은 실습 컨테이너와 같은 기록을 공유해서, 섞어 써도 됩니다.
 
-## 지금 있는 시나리오 (146개)
+## 지금 있는 시나리오 (150개)
 
 각 환경 안에서 카테고리별로 묶여 있어요. 웹 화면 왼쪽 목록과 `lab list` 가 같은 순서로 보여줍니다.
 
@@ -95,7 +95,7 @@ lab web --open            # http://localhost:4000
 | | 🧰 셸과 자동화 | command not found(PATH) · 사진 파일 이름 한꺼번에 바꾸기(for) · 정해진 시간에 자동으로 실행하기(cron) · 첫 셸 스크립트 만들기 · 앱이 환경 변수를 못 읽어요(export) · 이름에 공백이 있는 파일 한꺼번에 처리하기(xargs -0) · 터미널을 닫아도 작업이 계속 돌게(nohup) |
 | | 🌐 네트워크·원격 접속 | API 서버 상태 점검(curl, jq) · SSH 키로 접속 준비하기 · 엉뚱한 서버로 접속해요(/etc/hosts) · ssh 접속 별칭 만들기(~/.ssh/config) |
 | | 🚀 배포 스크립트 | 배포가 실패했어요(로그) · 윈도우에서 고친 배포 스크립트(CRLF) · 실패했는데 "배포 성공"이래요(set -e) · 새 버전이 망가졌어요, 롤백!(ln -sfn) · 손으로는 되는데 cron 에선 실패해요 |
-| | ☁️ AWS 서버(EC2) | .pem 키로 EC2 서버 접속하기(ec2-user, chmod 400) · 새 EC2 에서 앱이 안 떠요(user-data, cloud-init 로그) |
+| | ☁️ AWS 서버(EC2) | .pem 키로 EC2 서버 접속하기(ec2-user, chmod 400) · 새 EC2 에서 앱이 안 떠요(user-data, cloud-init 로그) · 보안 패치하되 Docker 는 건드리지 않기(apt-mark hold, kept back, reboot-required) |
 | | 🚨 장애 대응 | CPU를 잡아먹는 프로세스 · 디스크가 꽉 찼어요 · 포트가 이미 사용 중입니다 · CPU가 튀는 원인 찾기(top) · 지웠는데 디스크가 안 비어요(lsof) |
 | 🐍 **Python · Node.js** | 📂 파일 자동 처리 | 파일 정리 파이썬 스크립트 고치기 · pip install 이 막혀요(가상환경 venv) |
 | | 📊 엑셀·데이터 처리 | 엑셀 월별 시트 합쳐서 보고서 만들기(openpyxl) · 깨진 JSON 이 섞인 주문 집계(Node.js) · 한글이 깨지는 CSV 합치기(인코딩) · API 결과가 20개뿐이에요(페이지네이션) |
@@ -107,6 +107,7 @@ lab web --open            # http://localhost:4000
 | | 🏗️ 이미지와 Compose | Dockerfile 직접 써서 배포하기 · docker compose 로 한 번에 띄우기 · 이미지가 왜 이렇게 커요?(.dockerignore) |
 | | 🔗 네트워크와 볼륨 | 컨테이너끼리 연결이 안 돼요 · 업그레이드해도 데이터 지키기 · 컨테이너가 폴더에 못 써요(볼륨 권한) |
 | | 🚨 장애 대응·정리 | 계속 재시작하는 컨테이너 · Docker 가 디스크를 다 먹었어요 · 배포 스크립트가 두 번째부터 실패해요 · 메모리 먹는 컨테이너 가두기(--memory) · unhealthy 컨테이너 살리기(헬스체크) · port is already allocated |
+| | 🔧 Jenkins 운영 | Jenkins LTS 보안 업그레이드(백업, 버전 고정 태그) · Jenkins 플러그인 보안 업데이트(jenkins-plugin-cli) · 재부팅 후 Jenkins 가 안 떠요(재시작 정책, EBS, fstab) |
 | ☁️ **AWS (CLI)** | 🧭 AWS CLI 시작하기 | 처음 받은 AWS 계정 둘러보기(--query, --filters) |
 | | 🪣 S3 저장소 | S3 에 백업 올리고 웹사이트 동기화하기(sync --delete) · 계속 쌓이는 로그 버킷 정리 규칙(수명 주기) · 덮어쓰고 지워버린 설정 파일 되살리기(버전 관리) · 외부 업체에 파일 하나만 하루 동안 공유하기(미리 서명된 URL) · 브라우저 업로드가 CORS 에러로 막혀요(S3 CORS) · 서울 리전이 멈춰도 주문 기록은 남게(교차 리전 복제) |
 | | 🖥️ EC2·네트워크 | 전 세계에 열린 SSH 포트 막기(보안 그룹, IPv6) · 밤에는 개발 서버 끄기(태그, JMESPath) · 붙어 있지 않은 EBS 볼륨 정리(비용 절감) · 프라이빗 서버가 인터넷에 못 나가요(라우팅 테이블, NAT) · 새 서버로 이사하기(Route 53) · 로드 밸런서 뒤 서버를 새 버전으로 교체(ALB 대상 그룹) · NAT 요금 폭탄 줄이기(VPC 게이트웨이 엔드포인트) · 세일 이벤트 대비 서버 늘리고 줄이기(Auto Scaling) · DB 포트를 앱 서버에서만 열기(보안 그룹 참조) · 오래된 서버 이미지와 스냅샷 정리(AMI) · 놀고 있는 서버 줄이기(CloudWatch 지표, 인스턴스 타입) · 디스크 요금 20% 줄이기(gp2 → gp3) · 서버가 죽으면 예비 서버로 자동 전환(Route 53 장애 조치) · 안 쓰는 고정 IP 요금 줄이기(Elastic IP) |
@@ -131,6 +132,7 @@ lab web --open            # http://localhost:4000
 - 실습 컨테이너 **안에서 별도의 Docker 엔진**이 돌아가요(Docker-in-Docker). 실습 중에 만들고 지우는 컨테이너·이미지·볼륨은 **내 PC 의 Docker 와 완전히 분리**돼 있어서 마음껏 지워도 됩니다.
 - 이를 위해 Docker 환경의 실습 컨테이너만 **privileged 모드**로 실행해요. 내 PC 에서만 쓰는 연습용이라 괜찮지만, 공용 서버에 띄워 여러 사람이 쓰는 용도로는 쓰지 마세요.
 - 인터넷 없이도 되도록 `busybox` 이미지를 컨테이너 안에서 직접 만들어 둡니다. 그래서 `docker pull` 로 Docker Hub 이미지를 받는 대신, 준비된 이미지(`shop-web:1.0` 등)와 `busybox` 를 씁니다.
+- 🔧 Jenkins 문제의 `jenkins/jenkins:...` 이미지는 진짜 Jenkins 가 아니라 **가벼운 흉내 버전**이에요. 시작 로그, `X-Jenkins` 헤더, `/api/json`, `/pluginManager/api/json`, `jenkins-plugin-cli` 가 진짜처럼 동작하고, `docker` 명령과 볼륨·재시작 정책은 전부 진짜입니다.
 
 ## 웹 화면 사용 팁
 
