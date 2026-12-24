@@ -1,0 +1,6 @@
+title: Jenkins 플러그인 보안 업데이트
+category: jenkins
+level: 3
+minutes: 30
+tags: [jenkins, jenkins-plugin-cli, docker exec, JENKINS_HOME, 플러그인 호환성]
+summary: 보안 권고에 나온 플러그인만 고쳐진 버전으로 올린다. 어디에 설치해야 실제로 반영되는지, 최신 버전이 Jenkins 본체와 안 맞을 때 어떻게 되는지, 왜 재시작해야 하는지를 익힌다.
